@@ -28,3 +28,21 @@ button { background:var(--gold); color:var(--navy); border:0; border-radius:9px;
 button:hover { background:#ffb833; transform:translateY(-2px); }
 footer { text-align:center; background:var(--navy); color:white; padding:22px 18px; }
 @media(max-width:600px) { header {padding:24px 18px;} nav ul {gap:14px;} main {padding:22px 14px;} #about {justify-content:center;text-align:center;} #about img {width:140px;height:140px;} .skills {columns:1;} section {padding:22px 18px;} }
+/* ===== Week 3: JavaScript features ===== */
+header { position:relative; }
+.theme-toggle { position:absolute; top:24px; right:clamp(18px,4vw,40px); background:rgba(255,255,255,.12); color:#fff; border:1px solid rgba(255,255,255,.35); padding:8px 14px; font-size:.9rem; }
+.theme-toggle:hover { background:rgba(255,255,255,.22); }
+.form-message { min-height:1.5em; font-weight:600; }
+.form-message.error { color:#dc2626; }
+.form-message.success { color:#16a34a; }
+input.invalid { border-color:#dc2626; outline:2px solid #dc262640; }
+.back-to-top { position:fixed; right:22px; bottom:22px; box-shadow:0 8px 20px rgba(20,33,61,.25); opacity:0; visibility:hidden; transition:opacity .3s,visibility .3s,transform .2s; z-index:10; }
+.back-to-top.show { opacity:1; visibility:visible; }
+body.dark { --bg:#0b1220; --white:#16213a; --ink:#e2e8f0; }
+body.dark header { background:linear-gradient(135deg,#050a16,#101c33); }
+body.dark section h2 { color:var(--gold); }
+body.dark article { background:#1b2945; border-color:#2b3b5c; }
+body.dark article h3 { color:var(--gold); }
+body.dark input, body.dark textarea { background:#0f1a2e; color:var(--ink); border-color:#334155; }
+body.dark footer { background:#050a16; }
+@media(max-width:600px) { .theme-toggle { position:static; margin-top:14px; } }
