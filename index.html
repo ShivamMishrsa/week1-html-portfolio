@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Alex</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #1f2937; background: #f5f7fb; }
+    header { background: #14213d; color: white; padding: 28px 8%; }
+    header h1 { margin-bottom: 6px; }
+    nav ul { list-style: none; display: flex; gap: 22px; flex-wrap: wrap; margin-top: 12px; }
+    nav a { color: #dbeafe; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #fca311; }
+    main { max-width: 1000px; margin: auto; padding: 30px 20px; }
+    section { background: white; border-radius: 14px; padding: 26px; margin-bottom: 22px; box-shadow: 0 5px 18px rgba(20,33,61,.07); }
+    h2 { color: #14213d; margin-bottom: 14px; }
+    #about { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+    #about img { width: 160px; height: 160px; object-fit: cover; border-radius: 50%; }
+    ul.skills { padding-left: 22px; columns: 2; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    article { border: 1px solid #e5e7eb; border-radius: 12px; padding: 18px; background: #fbfdff; }
+    article h3 { color: #fca311; margin-bottom: 8px; }
+    form { display: grid; gap: 12px; }
+    label { font-weight: bold; }
+    input, textarea { width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; }
+    button { background: #fca311; color: #14213d; border: 0; border-radius: 8px; padding: 12px 20px; font-weight: bold; cursor: pointer; }
+    footer { text-align: center; background: #14213d; color: white; padding: 20px; }
+    @media (max-width: 600px) { header, main { padding-left: 18px; padding-right: 18px; } ul.skills { columns: 1; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Alex's Portfolio</h1>
+    <p>Computer Science Student | Aspiring Web Developer</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=500&q=80" alt="Laptop and workspace representing a student learning web development">
+      <div>
+        <h2>About Me</h2>
+        <p>Hello! I'm a computer science student interested in web development, problem solving and building useful digital experiences. I enjoy learning new technologies and turning ideas into simple, user-friendly projects.</p>
+      </div>
+    </section>
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skills">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>C++</li>
+        <li>Git &amp; GitHub</li><li>Responsive Design</li>
+      </ul>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article><h3>Personal Portfolio</h3><p>A responsive page that introduces me, lists skills and showcases work.</p></article>
+        <article><h3>Task Manager</h3><p>A simple task-list concept to organize daily activities and track progress.</p></article>
+        <article><h3>AgriNexus</h3><p>A gamified sustainable farming platform concept that encourages eco-friendly practices.</p></article>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <div><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your name" required></div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+        <div><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea></div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Alex | Built with HTML</p></footer>
+</body>
+</html>
