@@ -1,1 +1,30 @@
-/* CSS file content supplied in upload context */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+:root { --navy:#14213d; --gold:#fca311; --ink:#1f2937; --muted:#64748b; --bg:#f5f7fb; --white:#fff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { font-family:'Poppins',Arial,sans-serif; line-height:1.7; color:var(--ink); background:var(--bg); }
+header { background:linear-gradient(135deg,#14213d,#233e67); color:white; padding:30px clamp(18px,8vw,100px); }
+header h1 { font-size:clamp(1.7rem,4vw,2.5rem); margin-bottom:4px; }
+header p { color:#dbeafe; }
+nav ul { list-style:none; display:flex; gap:20px; flex-wrap:wrap; margin-top:16px; }
+nav a { color:#dbeafe; text-decoration:none; font-weight:600; transition:color .2s; }
+nav a:hover,nav a:focus { color:var(--gold); }
+main { width:min(1000px,100%); margin:auto; padding:32px 20px; }
+section { background:var(--white); border-radius:16px; padding:clamp(20px,4vw,30px); margin-bottom:24px; box-shadow:0 8px 24px rgba(20,33,61,.07); }
+section h2 { color:var(--navy); margin-bottom:16px; font-size:1.5rem; }
+#about { display:flex; align-items:center; gap:28px; flex-wrap:wrap; }
+#about img { width:170px; height:170px; object-fit:cover; border-radius:50%; border:5px solid #fff3d6; }
+#about div { flex:1; min-width:220px; }
+.skills { padding-left:24px; columns:2; column-gap:30px; }
+.projects { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr)); gap:18px; }
+article { border:1px solid #e5eaf2; border-radius:14px; padding:20px; background:#fbfdff; transition:transform .2s,box-shadow .2s,border-color .2s; }
+article:hover { transform:translateY(-5px); box-shadow:0 12px 26px rgba(20,33,61,.12); border-color:var(--gold); }
+article h3 { color:#bd7900; margin-bottom:8px; }
+form { display:grid; gap:14px; }
+label { display:block; font-weight:600; margin-bottom:5px; }
+input,textarea { width:100%; padding:12px 14px; border:1px solid #cbd5e1; border-radius:9px; font:inherit; background:#fff; }
+input:focus,textarea:focus { outline:2px solid #fca31170; border-color:var(--gold); }
+button { background:var(--gold); color:var(--navy); border:0; border-radius:9px; padding:12px 20px; font:inherit; font-weight:700; cursor:pointer; transition:background .2s,transform .2s; }
+button:hover { background:#ffb833; transform:translateY(-2px); }
+footer { text-align:center; background:var(--navy); color:white; padding:22px 18px; }
+@media(max-width:600px) { header {padding:24px 18px;} nav ul {gap:14px;} main {padding:22px 14px;} #about {justify-content:center;text-align:center;} #about img {width:140px;height:140px;} .skills {columns:1;} section {padding:22px 18px;} }
